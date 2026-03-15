@@ -1,0 +1,10 @@
+config load "D:\ws-stm32\F401CD_SIMMULINK_003-ConnectedIO\simulink\F4-gettingStartedConnectedIO.ioc"
+project toolchain STM32CubeIDE
+
+SetStructure Advanced
+
+project setCustomFWPath "C:\Users\DELL\STM32Cube\Repository\STM32Cube_FW_F4_V1.28.0"
+
+project generate 
+
+exit wait

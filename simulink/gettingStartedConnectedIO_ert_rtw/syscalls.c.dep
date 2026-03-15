@@ -1,0 +1,2 @@
+syscalls.c.o: \
+ D:/ws-stm32/F401CD_SIMMULINK_003-ConnectedIO/simulink/STM32CubeIDE/Application/User/Core/syscalls.c

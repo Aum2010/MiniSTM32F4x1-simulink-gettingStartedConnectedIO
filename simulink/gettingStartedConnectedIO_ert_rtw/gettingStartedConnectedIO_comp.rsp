@@ -1,0 +1,21 @@
+-ID:/ws-stm32/F401CD_SIMMULINK_003-ConnectedIO/simulink
+-ID:/ws-stm32/F401CD_SIMMULINK_003-ConnectedIO/simulink/gettingStartedConnectedIO_ert_rtw
+-I"D:/Program Files/MATLAB/R2025b/extern/include"
+-I"D:/Program Files/MATLAB/R2025b/simulink/include"
+-I"D:/Program Files/MATLAB/R2025b/rtw/c/src"
+-I"D:/Program Files/MATLAB/R2025b/rtw/c/src/ext_mode/common"
+-I"D:/Program Files/MATLAB/R2025b/rtw/c/ert"
+-I"D:/Program Files/MATLAB/R2025b/toolbox/target/shared/armcortexmbase/scheduler/include"
+-I"D:/Program Files/MATLAB/R2025b/toolbox/target/shared/armcortexmbase/xcp/include"
+-I"D:/Program Files/MATLAB/R2025b/rtw/c/src/ext_mode/serial"
+-IC:/ProgramData/MATLAB/SupportPackages/R2025b/toolbox/shared/supportpackages/stm32/include
+-I"D:/Program Files/MATLAB/R2025b/toolbox/target/shared/svd/common/include"
+-IC:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include
+-IC:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include
+-IC:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp
+-ID:/ws-stm32/F401CD_SIMMULINK_003-ConnectedIO/simulink/Drivers/STM32F4xx_HAL_Driver/Inc
+-ID:/ws-stm32/F401CD_SIMMULINK_003-ConnectedIO/simulink/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy
+-ID:/ws-stm32/F401CD_SIMMULINK_003-ConnectedIO/simulink/Drivers/CMSIS/Device/ST/STM32F4xx/Include
+-ID:/ws-stm32/F401CD_SIMMULINK_003-ConnectedIO/simulink/Drivers/CMSIS/Include
+-ID:/ws-stm32/F401CD_SIMMULINK_003-ConnectedIO/simulink/Core/Inc
+-I../Core/Inc

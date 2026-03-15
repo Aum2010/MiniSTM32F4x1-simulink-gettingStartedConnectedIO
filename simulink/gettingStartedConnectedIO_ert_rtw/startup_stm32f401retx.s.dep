@@ -1,0 +1,2 @@
+startup_stm32f401retx.s.o: \
+ D:/ws-stm32/F401CD_SIMMULINK_003-ConnectedIO/simulink/STM32CubeIDE/Application/User/Startup/startup_stm32f401retx.s
